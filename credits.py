@@ -1,0 +1,1 @@
+bot_token = "8587145713:AAFk9kCUsfpIToQZtNGbWQvwIC2BFByCOlI"
